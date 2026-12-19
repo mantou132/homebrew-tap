@@ -1,28 +1,28 @@
 class Agentdeckd < Formula
   desc "Local agent daemon and session manager for AgentDeck"
   homepage "https://github.com/mantou132/AgentDeck"
-  version "1.3.4"
+  version "1.3.5"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/mantou132/AgentDeck/releases/download/v1.3.4/agentdeckd-aarch64-apple-darwin.tar.gz"
-      sha256 "bf8f02b014f50bbb452904d250b928aa59721f6f29dac95961284a10f9d85fd4"
+      url "https://github.com/mantou132/AgentDeck/releases/download/v1.3.5/agentdeckd-aarch64-apple-darwin.tar.gz"
+      sha256 "71b4195e84b7764a25f48d5d900c30f51c7c5e574bfbe19aedacc16bda2af8a6"
     end
     on_intel do
-      url "https://github.com/mantou132/AgentDeck/releases/download/v1.3.4/agentdeckd-x86_64-apple-darwin.tar.gz"
-      sha256 "3d9239abd86fbd2dae3b1b69c39b84c3696ef8fa9f0ea8eee9dca94f04123f9e"
+      url "https://github.com/mantou132/AgentDeck/releases/download/v1.3.5/agentdeckd-x86_64-apple-darwin.tar.gz"
+      sha256 "04ff8cadeff5055794eac312f8c37f860ec0f9eacafd82817b12794da0d2e8a8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mantou132/AgentDeck/releases/download/v1.3.4/agentdeckd-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "0ae1fe0a86b1b2bbe99469ff07883b902ad0d798971e0c8c2c4262c963b9028b"
+      url "https://github.com/mantou132/AgentDeck/releases/download/v1.3.5/agentdeckd-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7a124fa0ad0b4b55c0f4a5b5b1bb877bc6e52f58633690643ded3d288e1ecd58"
     end
     on_intel do
-      url "https://github.com/mantou132/AgentDeck/releases/download/v1.3.4/agentdeckd-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c1318b32a4b3aeda6450fcdd23ab394a366cca24127c2e83df8ecb5a41a4bcb7"
+      url "https://github.com/mantou132/AgentDeck/releases/download/v1.3.5/agentdeckd-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8a199b70b1e86bf487eb004ff8fb7bcbccba81d4e4284d057b8d7350c12d616c"
     end
   end
 
