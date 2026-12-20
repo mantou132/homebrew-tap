@@ -1,28 +1,28 @@
 class Browser4agent < Formula
   desc "MCP server that reads browser tab content and controls the browser"
   homepage "https://github.com/mantou132/browser4agent"
-  version "0.7.1"
+  version "0.8.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/mantou132/browser4agent/releases/download/v0.7.1/browser4agent-aarch64-apple-darwin.tar.gz"
-      sha256 "ea62c511ecf1b523cd63ef97a1c370a23ec3a52d515c3a6fa92fe5698c638188"
+      url "https://github.com/mantou132/browser4agent/releases/download/v0.8.0/browser4agent-aarch64-apple-darwin.tar.gz"
+      sha256 "c186c77357491f217af40b0179fb481f53010a939a63907ccd566cf9ba269eef"
     end
     on_intel do
-      url "https://github.com/mantou132/browser4agent/releases/download/v0.7.1/browser4agent-x86_64-apple-darwin.tar.gz"
-      sha256 "ea5cd58b39e4eda0066cd0cc5ac49204cc0371fd8cac03d22cdcb9d0d8f8f1b7"
+      url "https://github.com/mantou132/browser4agent/releases/download/v0.8.0/browser4agent-x86_64-apple-darwin.tar.gz"
+      sha256 "0c6f8f75014436fde66fca23ae8e599b643605578c9158e43ed6304b4d0a3fc5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mantou132/browser4agent/releases/download/v0.7.1/browser4agent-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7816b230781efa654532ce527069c9009d95901f590bdb87145912dc39b67fe5"
+      url "https://github.com/mantou132/browser4agent/releases/download/v0.8.0/browser4agent-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "364eea456cd4b60d872577834c232203b9022f08f38636328ef460e560c11854"
     end
     on_intel do
-      url "https://github.com/mantou132/browser4agent/releases/download/v0.7.1/browser4agent-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "cb88c75abbb8b9b266a3d3587066289c2b78560a946b3acb1004e0b693d697eb"
+      url "https://github.com/mantou132/browser4agent/releases/download/v0.8.0/browser4agent-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "77c7370465864da70db316d9826da14f59f0ace7b316cf3c16bfbdce1e5d2b03"
     end
   end
 
